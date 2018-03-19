@@ -1,8 +1,8 @@
 The list of barriers to deal with
 
-* [Remote Communities](Remote Communities)
-* [No Broadband](No Broadband)
-* [No Computer](No Computer)
+* [Remote Communities](RemoteCommunities)
+* [No Broadband](NoBroadband)
+* [No Computer](NoComputer)
 * [Literacy](Literacy)
-* [Visual Impairment](Visual Impairment)
+* [Visual Impairment](VisualImpairment)
 * [Language](Language)
