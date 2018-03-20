@@ -6,3 +6,4 @@ The list of barriers to deal with
 * [Literacy](Literacy)
 * [Visual Impairment](VisualImpairment)
 * [Language](Language)
+* [Complex Language](ComplexLanguage)
