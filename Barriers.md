@@ -1,9 +1,9 @@
 The list of barriers to deal with
 
-* [Remote Communities](RemoteCommunities)
-* [No Broadband](NoBroadband)
-* [No Computer](NoComputer)
-* [Literacy](Literacy)
-* [Visual Impairment](VisualImpairment)
-* [Language](Language)
-* [Complex Language](ComplexLanguage)
+* [[Remote Communities]]
+* [[No Broadband]]
+* [[No Computer]]
+* [[Literacy]]
+* [[Visual Impairment]]
+* [[Language]]
+* [[Complex Language]]
