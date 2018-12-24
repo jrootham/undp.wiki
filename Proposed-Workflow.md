@@ -2,7 +2,9 @@
 
 Here is the all singing all dancing proposed workflow.  If some features are cut there may be modifications to this.  Not all of this workflow will be used for every Resolution.  The order is not completely fixed and there may be some loops in the process.
 
-An Author writes a Motivating Essay in a Category about the issue that is the subject of the proposed Resolution.  Members discuss the issue.  
+An Author writes a Motivating Essay in a Category about the issue that is the subject of the proposed Resolution.  
+
+Members discuss the issue.  
 
 The Author writes the Resolution. 
 
