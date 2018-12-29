@@ -4,7 +4,7 @@ Here is the all singing all dancing proposed workflow.  If some features are cut
 
 An Author writes a Motivating Essay in a Section about the issue that is the subject of the proposed Resolution.  
 
-Members discuss the issue.  There may be Moderation.
+Members discuss the issue.  Comments are subject to Moderation.
 
 The Author writes the Resolution. 
 
