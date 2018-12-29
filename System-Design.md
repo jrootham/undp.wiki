@@ -30,3 +30,6 @@
 ### Possibly Good Stuff
 
 * [[Private Messages]]
+* [[Searching]]
+* [[Statistics]]
+
