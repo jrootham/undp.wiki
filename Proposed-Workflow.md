@@ -4,7 +4,7 @@ Here is the all singing all dancing proposed workflow.  If some features are cut
 
 All text entered may be Translated.
 
-An Author writes a Motivating Essay in a Section about the issue that is the subject of the proposed Resolution.
+An Author creates a Resolution Stream by selecting a Section and writing a Title and a Motivating Essay.  She may also write a Resolution.
 
 Members discuss the issue.  Comments are subject to Moderation.
 
@@ -18,13 +18,7 @@ Members discuss the Resolution.
 
 The Author may request a Straw Poll on the Resolution.  
 
-The Author may propose an Amendment.  
-
-Members discuss the Amendment. 
-
-The Author may request a Straw Poll on the Amendment. 
-
-The Author may incorporate the Amendment.
+At any time the Author may edit the Title, Motivating Essay, or Resolution.  This will create a new version.
 
 Members Submit the Resolution to their Riding Association Secretary.
 
