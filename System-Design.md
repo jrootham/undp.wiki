@@ -15,6 +15,7 @@
 
 ### Basic Requirements
 
+* [[Translation]]
 * [[Comment System]]
 * [[Moderation]]
 * [[Resolution Submission - to Riding]]
