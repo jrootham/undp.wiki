@@ -1,11 +1,13 @@
 # System Design
+The design is described as if the Irreducible Minimum, Basic Requirements, and Good Stuff are implemented but Possibly Good Stuff, and Probably Not Good Stuff are not.
 * [[Definitions]]
 * [[Proposed Workflow]]
 ## Features
 ### Irreducible Minimum
 * [[Identity]]
 * [[Roles]]
-* [[Resolution Entry]]
+* [[Resolution Stream]]
+* [[Navigation]]
 * [[Section Allocation]]
 * [[Priority Voting]]
 * [[Priority Vote Counting]]
@@ -21,6 +23,7 @@
 * [[Straw Polls]]
 ### Possibly Good Stuff
 * [[Private Messages]]
+* [[Riding Association Support]]
 * [[Searching]]
 * [[Statistics]]
 ### Probably Not Good Stuff
