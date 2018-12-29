@@ -1,5 +1,6 @@
 # System Design
 
+* [[Definitions]]
 * [[Proposed Workflow]]
 
 ## Features
