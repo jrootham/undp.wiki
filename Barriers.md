@@ -7,3 +7,5 @@ The list of barriers to deal with
 * [[Visual Impairment]]
 * [[Language]]
 * [[Complex Language]]
+* [[Fear of Internet]]
+
