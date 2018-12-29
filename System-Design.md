@@ -1,40 +1,32 @@
 # System Design
 
-[[Proposed Workflow]]
+* [[Proposed Workflow]]
 
 ## Features
 
 ### Irreducible Minimum
 
-[[Identity]]
-
-[[Roles]]
-
-[[Resolution Entry]]
-
-[[Category Allocation]]
-
-[[Priority Voting]]
-
-[[Priority Vote Counting]]
+* [[Identity]]
+* [[Roles]]
+* [[Resolution Entry]]
+* [[Section Allocation]]
+* [[Priority Voting]]
+* [[Priority Vote Counting]]
 
 ### Basic Requirements
 
-[[Comment System]]
-
-[[Resolution Submission - to Riding]]
-
-[[Resolution Submission - to Convention]]
+* [[Comment System]]
+* [[Moderation]]
+* [[Resolution Submission - to Riding]]
+* [[Resolution Submission - to Convention]]
 
 ### Good Stuff
 
-[[Motivating Essay]]
-
-[[Forking Resolutions]]
-
-[[Amendments]]
-
-[[Straw Polls]]
+* [[Motivating Essay]]
+* [[Forking Resolutions]]
+* [[Amendments]]
+* [[Straw Polls]]
 
 ### Possibly Good Stuff
 
+* [[Private Messages]]
