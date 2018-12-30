@@ -1,0 +1,1 @@
+In a sum of ranks voting system each Member provides a ranking of the complete list.  It is probably easiest to supply a with buttons to adjust each item up or down.  This would remove the spoiled ballot problem.  The result is the list ordered by the lowest sum of ranks.
