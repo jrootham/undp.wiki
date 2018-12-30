@@ -12,6 +12,9 @@ A comment on the proposed resolution.  It is linked to the versions of the Title
 Everything association with a resolution.  The Section, all of the versions of the Title, Motivating Essay, and  Resolution, all of the Comments, all of the Straw Polls, and all of the associated Translations.
 ### Fork
 A way of creating a new Resolution Stream.  It copies the current Section, Title, Motivating Essay, and Resolution from another Resolution Stream.  It includes a link back to the Resolution Stream it is Forked from.  This is used when a Member wants to take the resolution in a different direction from the Author and/or wants to use different language.
+### Approved Resolution
+A Resolution Stream which has been passed by a Riding Association.
+
 
 
 
