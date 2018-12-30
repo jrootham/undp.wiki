@@ -1,0 +1,1 @@
+In ranking by approval voting each Member each member gets a fixed number of votes.  This should be less than the number of options.  They apply one or more votes to the set of Approved Resolutions 
