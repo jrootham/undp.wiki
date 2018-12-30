@@ -1,0 +1,1 @@
+In a partial sum of ranks a fixed number of items (less than the total) are ranked and the result is ordered on the inverse sum of ranks where unranked items are allocated a large number. 
