@@ -8,7 +8,7 @@ The voting system is yet to be determined, we should test several.
 
 Options include:
 * [[Approval Voting]]
-* [[Complete Ranking]]
-* [[Partial Ranking]]
+* [[Complete Sum of Ranks]]
+* [[Partial Sum of Ranks]]
 
 
