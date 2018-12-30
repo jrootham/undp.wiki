@@ -10,6 +10,7 @@ The design is described as if the Irreducible Minimum, Basic Requirements, and G
 * [[Navigation]]
 * [[Section Allocation]]
 * [[Priority Voting]]
+* [[Auditing]]
 * [[Priority Vote Counting]]
 ### Basic Requirements
 * [[Translation]]
