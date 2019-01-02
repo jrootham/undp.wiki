@@ -6,6 +6,8 @@ It is very preferable to have a single screen for membership and identity mainte
 
 The primary identity key should be the NDP membership number.
 
+Riding Association membership is a maintained attribute.
+
 The displayed identity will be the persons name and riding association.
 
 There will be a separate unique (short) name for signing on.
