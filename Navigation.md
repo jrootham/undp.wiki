@@ -6,4 +6,7 @@ There are links to previous versions of Resolution Packages in the Resolution St
 
 When you are in a Resolution Stream that has been created from [[Forking]] or [[Merging]] there will be links to the Resolution Streams this one was derived from.
 
+There will be a list of Straw Polls to navigate to.
+
+
 
