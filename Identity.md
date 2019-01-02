@@ -11,3 +11,6 @@ The displayed identity will be the persons name and riding association.
 There will be a separate unique (short) name for signing on.
 
 We should use passwords, they should be required to be long (15 characters).  They should be checked against popular cracking software and those that are cracked should be blacklisted.
+
+The identity system should be available to other applications the NDP decides to create.
+
