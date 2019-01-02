@@ -1,0 +1,1 @@
+Given the broad access to this system (every NDP member) it seems likely that issues of inappropriate content will arise.  We will need people with moderation powers.  This will start with giving warnings and escalate up to the established processes for evicting people from the party.  Exactly what the rules and sanctions will be requires further discussion.
