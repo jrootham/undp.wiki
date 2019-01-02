@@ -20,13 +20,13 @@ The design is described as if the Irreducible Minimum, Basic Requirements, and G
 * [[Resolution Submission - to Convention]]
 ### Good Stuff
 * [[Motivating Statement]]
-* [[Forking Resolutions]]
+* [[Forking]]
 * [[Straw Polls]]
 * [[Riding Association Support]]
 ### Possibly Good Stuff
 * [[Private Messages]]
 * [[Searching]]
-* [[Statistics]]
+* [[Reports]]
 * [[Merging]]
 ### Probably Not Good Stuff
 * [[Amendments]]
