@@ -19,13 +19,14 @@ The design is described as if the Irreducible Minimum, Basic Requirements, and G
 * [[Resolution Submission - to Riding]]
 * [[Resolution Submission - to Convention]]
 ### Good Stuff
-* [[Motivating Essay]]
+* [[Motivating Statement]]
 * [[Forking Resolutions]]
 * [[Straw Polls]]
+* [[Riding Association Support]]
 ### Possibly Good Stuff
 * [[Private Messages]]
-* [[Riding Association Support]]
 * [[Searching]]
 * [[Statistics]]
+* [[Merging]]
 ### Probably Not Good Stuff
 * [[Amendments]]
