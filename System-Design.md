@@ -28,5 +28,6 @@ The design is described as if the Irreducible Minimum, Basic Requirements, and G
 * [[Searching]]
 * [[Reports]]
 * [[Merging]]
+* [[Caching]]
 ### Probably Not Good Stuff
 * [[Amendments]]
