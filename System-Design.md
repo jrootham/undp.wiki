@@ -6,7 +6,7 @@ The design is described as if the Irreducible Minimum, Basic Requirements, and G
 ### Irreducible Minimum
 * [[Identity]]
 * [[Roles]]
-* [[Resolution Stream]]
+* [[Resolution Package]]
 * [[Navigation]]
 * [[Section Allocation]]
 * [[Priority Voting]]
